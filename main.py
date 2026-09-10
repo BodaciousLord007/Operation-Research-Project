@@ -67,7 +67,7 @@ obj = sum(x[j] * cost[i] for i, j in enumerate(cit))
 
 optimal = Model(container=cont, name='optimal', equations=cont.getEquations(), problem=Problem.MIP, sense=Sense.MIN, objective=obj)
 
-optimal.solve(output=sys.stdout, options=Options(solver='CPLEX', iteration_limit=10000, job_time_limit=1000, time_limit=1000))
+optimal.solve(solver='CPLEX', output=sys.stdout, options=Options(iteration_limit=10000, time_limit=1000))
 
 # Extracting coordinates of stores
 buildingCosts = optimal.objective_value * 1000
