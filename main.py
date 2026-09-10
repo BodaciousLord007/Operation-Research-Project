@@ -4,7 +4,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.cm as cm
 import geopy.distance
-from gamspy import *
+from gamspy import Container, Set, Variable, Equation, Model, Problem, Sense, Options
 import sys
 import os
 
